@@ -76,7 +76,7 @@
       "platform": "linux/amd64"
     },
     "easyproxy": {
-      "image": "ghcr.io/realbestia1/easyproxy@sha256:f6d4f23caf4f08a84b721748d820415341b9da407f22cd9cb9781317602adda9",
+      "image": "ghcr.io/realbestia1/easyproxy@sha256:43209f923112b6cd874d21dcf23cfcf9f1f5e7989ab4b5424cc378d5e68822e9",
       "platform": "linux/amd64"
     },
     "streamvix": {
