@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:67b42f6b8604505a9d52b3c76fb039ad627cfac333edc4e37f07872c93dd84e7",
+    "image": "ghcr.io/viren070/aiostreams@sha256:8474956287dddf790f48e14087f541816263df27ce5412ecb26171061a3cda1c",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -90,7 +90,7 @@
     "configured_image": "quay.io/oauth2-proxy/oauth2-proxy:latest"
   },
   "easyproxy": {
-    "image": "ghcr.io/realbestia1/easyproxy@sha256:43209f923112b6cd874d21dcf23cfcf9f1f5e7989ab4b5424cc378d5e68822e9",
+    "image": "ghcr.io/realbestia1/easyproxy@sha256:dc688d782a9df6edbbef0099e3c9285000d774e66cb1601eb9c70a9a4f3dc15f",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/realbestia1/easyproxy:latest"
   },
