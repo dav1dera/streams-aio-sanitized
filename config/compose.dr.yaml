@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:8474956287dddf790f48e14087f541816263df27ce5412ecb26171061a3cda1c",
+      "image": "ghcr.io/viren070/aiostreams@sha256:9a1d31a97bd495498baf5be2243dea54b606833ea0031fff204bb4600f0e6eac",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -68,7 +68,7 @@
       "platform": "linux/amd64"
     },
     "gost": {
-      "image": "gogost/gost@sha256:53d164fa22ec7a91d1650ead76e050893b1496b522d67f0baad5575660dfca47",
+      "image": "gogost/gost@sha256:7acd4700cc7ca363800ec8b9d8c80dc8dd0ad0099b89af6c0cfabaeaa99a16f2",
       "platform": "linux/amd64"
     },
     "oauth2-proxy": {
@@ -88,7 +88,7 @@
       "platform": "linux/amd64"
     },
     "aiomanager": {
-      "image": "ghcr.io/sonicx161/aiomanager@sha256:36bcf06e7c6361d8a9f08b264bd0861a27010d9b58c4ec222d9bc3a6743cd527",
+      "image": "ghcr.io/sonicx161/aiomanager@sha256:d18e90247cb544fa83f2e60e79217f7ec4bc93b117caa422c2eb8acdaa98204a",
       "platform": "linux/amd64"
     },
     "homepage": {
