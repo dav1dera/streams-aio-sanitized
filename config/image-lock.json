@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:9a1d31a97bd495498baf5be2243dea54b606833ea0031fff204bb4600f0e6eac",
+    "image": "ghcr.io/viren070/aiostreams@sha256:7c582c079981d4d85bc7431d0f95e8b79f2fcede75e37f668767002c97d6cf51",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -60,7 +60,7 @@
     "configured_image": "postgres:18-alpine"
   },
   "redis": {
-    "image": "redis@sha256:ca1cb6df9313d0186b68f19b60fc2802e0c76e8542b2c05650b560e7bbb3cc8f",
+    "image": "redis@sha256:b80ef1faddf9f0770ea4ee3da03b9d826dc3e566d541a5ae6c833acf80307212",
     "platform": "linux/amd64",
     "configured_image": "redis:latest"
   },
@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:d18e90247cb544fa83f2e60e79217f7ec4bc93b117caa422c2eb8acdaa98204a",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:53ace3f98a0076ae3cef6b463fce6719f702f9a8cabfae9d9e53ae8a32a2e724",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
