@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:7c582c079981d4d85bc7431d0f95e8b79f2fcede75e37f668767002c97d6cf51",
+      "image": "ghcr.io/viren070/aiostreams@sha256:cd9b6f4034756918bb8b90035edd5cdd8a3531a58de731685f7c1b6cd178f24b",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -76,7 +76,7 @@
       "platform": "linux/amd64"
     },
     "easyproxy": {
-      "image": "ghcr.io/realbestia1/easyproxy@sha256:dc688d782a9df6edbbef0099e3c9285000d774e66cb1601eb9c70a9a4f3dc15f",
+      "image": "ghcr.io/realbestia1/easyproxy@sha256:e1a30840f6c16b58920fb785b457b174f7ebc8ed4c7d9827d7cf698208c47ee3",
       "platform": "linux/amd64"
     },
     "streamvix": {
@@ -120,7 +120,7 @@
       "platform": "linux/amd64"
     },
     "stremthru": {
-      "image": "muniftanjim/stremthru@sha256:947cfcb2601c67f2f21eb11bd1ea1e555889cec9e0b347cefd0c63754b9c641a",
+      "image": "muniftanjim/stremthru@sha256:cf2cb61ee80142c102b0a3be73885b528959e04944cc9e0280a8f39401ef53bf",
       "volumes": [
         "stremthru-data:/app/data"
       ],
