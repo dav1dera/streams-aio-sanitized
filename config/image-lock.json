@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:cd9b6f4034756918bb8b90035edd5cdd8a3531a58de731685f7c1b6cd178f24b",
+    "image": "ghcr.io/viren070/aiostreams@sha256:c30c089aed7008e45a4b7e62dcb5467f6d64bc3b5e0b4f45bf162891a92c0bae",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:53ace3f98a0076ae3cef6b463fce6719f702f9a8cabfae9d9e53ae8a32a2e724",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:77aaf79309854893e5a1d01e67e78caf553b9ffc8ae10d586749d946fa673de1",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
