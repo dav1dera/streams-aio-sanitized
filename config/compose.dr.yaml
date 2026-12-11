@@ -21,7 +21,7 @@
       "platform": "linux/amd64"
     },
     "npm": {
-      "image": "jc21/nginx-proxy-manager@sha256:04a9d0835560b9719ab577275f84fe1f713298a1c1e2bdefa034b87f10e062e1",
+      "image": "jc21/nginx-proxy-manager@sha256:d2af7b6fd844a03d20a4db93d0ec78391d66a87d71682ea84865bbb2493ad7de",
       "platform": "linux/amd64"
     },
     "cloudflare-ddns": {
@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:215b16c665cfd83e80784b4ea875a63924b13a563cea715e1aa12545e007baf0",
+      "image": "ghcr.io/viren070/aiostreams@sha256:53cf0e2ec0cbad89450520b4e127fd7a2b30545b6ff07eb9da91652a51eca5e8",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -60,7 +60,7 @@
       "platform": "linux/amd64"
     },
     "teamspeak": {
-      "image": "teamspeaksystems/teamspeak6-server@sha256:324c5a1e6d22e12b78f4342f7dbe215edcf4ca2fda6205c25ffb504e81463bc4",
+      "image": "teamspeaksystems/teamspeak6-server@sha256:2014c2c6798e71c05ba8bcd500e39f337b7da851df1e411d67054bc198518064",
       "platform": "linux/amd64"
     },
     "microwarp": {
