@@ -35,7 +35,7 @@
     "configured_image": "favonia/cloudflare-ddns:latest"
   },
   "aiometadata": {
-    "image": "ghcr.io/cedya77/aiometadata@sha256:3e4f0b479de6c58b4ceac513df0b29e0adcd3e26afdc729f2b1f709072becf74",
+    "image": "ghcr.io/cedya77/aiometadata@sha256:544479afee6f68c27f864a0344a482b341637032d39e86ab3a2ce669cbeda0b6",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/cedya77/aiometadata:latest"
   },
@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:e1efb4cc5918702677184d16d524af524eca27a93c232e39f708486c7cd2ebf9",
+    "image": "ghcr.io/viren070/aiostreams@sha256:123d2afa482135bd5eecbd9d6ade24bf9cee6c92fbf4bf03b64dd4390b389efd",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -90,22 +90,22 @@
     "configured_image": "quay.io/oauth2-proxy/oauth2-proxy:latest"
   },
   "easyproxy": {
-    "image": "ghcr.io/realbestia1/easyproxy@sha256:f13222270fe815ddb4fad3e1ce33fd637cf51bdfecadded3ab4b81970bdb3321",
+    "image": "ghcr.io/realbestia1/easyproxy@sha256:993c04f20c66a5902967080d55298c3ab20b5cd98da413c8c0c96b6a97a2c125",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/realbestia1/easyproxy:latest"
   },
   "streamvix": {
-    "image": "qwertyuiop8899/streamvix@sha256:9b3d4863f529a2e117352eeeaa19cefbc7c7572af70fac5577e9d56465775859",
+    "image": "qwertyuiop8899/streamvix@sha256:1a95d9561d2e060bc6a27658b46c7171c12d4075170f96fde47a5ef2f1bef828",
     "platform": "linux/amd64",
     "configured_image": "qwertyuiop8899/streamvix:latest"
   },
   "tvvoo": {
-    "image": "qwertyuiop8899/tvvoo@sha256:b026f9e534a76fb63eea3cd25f288ef43eb628d9cf4d816fdaac638b18590d94",
+    "image": "qwertyuiop8899/tvvoo@sha256:81d43775940ac0aa47bdc03daca7ce8b7c658b3fad06df6a04d92cc89f3ccbac",
     "platform": "linux/amd64",
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:c1fb988c322e8434e4d430e6a56b0598520f01e478a09f25e41a32fa7362bdb4",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:6761babfdf23b3850661f58477cfbc749721a90b4d34b1615f6672a53ab33b0e",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
