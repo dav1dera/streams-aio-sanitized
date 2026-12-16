@@ -150,7 +150,7 @@
     "configured_image": "muniftanjim/stremthru:latest"
   },
   "jackett": {
-    "image": "lscr.io/linuxserver/jackett@sha256:e3ab924fd49c8a519d1f1f3cfe3a7273b7de552aef1beffcad4a122c5db28e15",
+    "image": "lscr.io/linuxserver/jackett@sha256:2441fec302e107aec77453aec2420ff19cc3a3d77c00a4a93171c738ee82cb32",
     "platform": "linux/amd64",
     "configured_image": "lscr.io/linuxserver/jackett:latest"
   },
