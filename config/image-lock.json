@@ -35,7 +35,7 @@
     "configured_image": "favonia/cloudflare-ddns:latest"
   },
   "aiometadata": {
-    "image": "ghcr.io/cedya77/aiometadata@sha256:544479afee6f68c27f864a0344a482b341637032d39e86ab3a2ce669cbeda0b6",
+    "image": "ghcr.io/cedya77/aiometadata@sha256:8e0fc2ab30b14f7d19f8f18364b5b52ed1f6cb855661f17730db236534f40f0d",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/cedya77/aiometadata:latest"
   },
@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:123d2afa482135bd5eecbd9d6ade24bf9cee6c92fbf4bf03b64dd4390b389efd",
+    "image": "ghcr.io/viren070/aiostreams@sha256:c6e8f6644d62aae9967656957e4bfc5470b13a3e5d6d3321db3cb5abc00c1f06",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:2aa3975d0c3ac406dd20432752b244eb8aec83d8331a5aebca1af8d7cdb15624",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:1052d6be9a597ed9ef0a0c2c3827cc4c3ace117b75eea2d47cd7cf0fec486cb5",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
