@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:c6e8f6644d62aae9967656957e4bfc5470b13a3e5d6d3321db3cb5abc00c1f06",
+    "image": "ghcr.io/viren070/aiostreams@sha256:194c77352a3e840516170beb49cdc631c7f268388fc19f02bf230089aeb1a24d",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -55,7 +55,7 @@
     "configured_image": "edoburu/pgbouncer:latest"
   },
   "postgres": {
-    "image": "postgres@sha256:4239b4eefbca93fc6c8acc998198c6fdccfdf74d1c05f4aebf882998bdc01411",
+    "image": "postgres@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d",
     "platform": "linux/amd64",
     "configured_image": "postgres:18-alpine"
   },
@@ -90,7 +90,7 @@
     "configured_image": "quay.io/oauth2-proxy/oauth2-proxy:latest"
   },
   "easyproxy": {
-    "image": "ghcr.io/realbestia1/easyproxy@sha256:8afb0701d380754d3d44fe9bda5c09d4369a5fc1a17ad6a1e3170f5207606e23",
+    "image": "ghcr.io/realbestia1/easyproxy@sha256:fd159ac6e0c73d366d4d981385a651ce508a03ff05e49d55b39572f7b7aefd0c",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/realbestia1/easyproxy:latest"
   },
@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:1052d6be9a597ed9ef0a0c2c3827cc4c3ace117b75eea2d47cd7cf0fec486cb5",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:cff9a8342887d16217f6e16cd24d058bceac4d9b0dd72659aff4e5924ba06c68",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
