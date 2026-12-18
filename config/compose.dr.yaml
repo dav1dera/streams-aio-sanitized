@@ -5,7 +5,7 @@
       "platform": "linux/amd64"
     },
     "portainer": {
-      "image": "portainer/portainer-ce@sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a",
+      "image": "portainer/portainer-ce@sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f",
       "platform": "linux/amd64"
     },
     "dnscrypt-proxy": {
@@ -41,7 +41,7 @@
       "platform": "linux/amd64"
     },
     "pgbouncer": {
-      "image": "edoburu/pgbouncer@sha256:bc8b7853f9f0b488bd2c5c68d9c83f0466f6e874b7a8e027298e9cffb4f44e3a",
+      "image": "edoburu/pgbouncer@sha256:60da975e9d47dd4785df5f855ee803dd54a185cc9509a6c81497b18756cabc08",
       "platform": "linux/amd64"
     },
     "postgres": {
@@ -60,7 +60,7 @@
       "platform": "linux/amd64"
     },
     "teamspeak": {
-      "image": "teamspeaksystems/teamspeak6-server@sha256:2014c2c6798e71c05ba8bcd500e39f337b7da851df1e411d67054bc198518064",
+      "image": "teamspeaksystems/teamspeak6-server@sha256:5f421094fe083cd468d498dacb6ecbedf252dd1cc0cbacc524124ef0bed74cf9",
       "platform": "linux/amd64"
     },
     "microwarp": {
@@ -88,7 +88,7 @@
       "platform": "linux/amd64"
     },
     "aiomanager": {
-      "image": "ghcr.io/sonicx161/aiomanager@sha256:cff9a8342887d16217f6e16cd24d058bceac4d9b0dd72659aff4e5924ba06c68",
+      "image": "ghcr.io/sonicx161/aiomanager@sha256:387f7f72de4009f4db6a4a8e93d066d49eccb3a784504c5a0c13e07cc260c260",
       "platform": "linux/amd64"
     },
     "homepage": {
