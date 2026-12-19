@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:387f7f72de4009f4db6a4a8e93d066d49eccb3a784504c5a0c13e07cc260c260",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:f23319cafee4c02c44f1299d5abbfba0f9512e8c1d3f7e6a5d4366673a644439",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
