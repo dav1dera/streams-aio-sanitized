@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:194c77352a3e840516170beb49cdc631c7f268388fc19f02bf230089aeb1a24d",
+    "image": "ghcr.io/viren070/aiostreams@sha256:99187461706e16fc1631d6d44107ddd5ee1dffe95442b81e1d38069b0eefaf8d",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -65,7 +65,7 @@
     "configured_image": "redis:latest"
   },
   "wud": {
-    "image": "getwud/wud@sha256:423d51dc9d6c6ee063bcf19756e5d7b844cfd8ba7e3ac276092a0fac23ff0252",
+    "image": "getwud/wud@sha256:8712a77abef7b5df8098b9f13d97da2fe2c162b9140369e7d5f1f53bafeb8539",
     "platform": "linux/amd64",
     "configured_image": "getwud/wud:latest"
   },
