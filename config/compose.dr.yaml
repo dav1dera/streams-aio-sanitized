@@ -9,7 +9,7 @@
       "platform": "linux/amd64"
     },
     "dnscrypt-proxy": {
-      "image": "klutchell/dnscrypt-proxy@sha256:fb14dc76eb392bba8fe96beecc7d0370cd3cc49944f2da182e9963c2e2575082",
+      "image": "klutchell/dnscrypt-proxy@sha256:76e7bca572b3e4dc50191ab3a0a0c12c629da7ba5dfa001f92b2f1c2d00b9ba8",
       "platform": "linux/amd64"
     },
     "headscale": {
@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:99187461706e16fc1631d6d44107ddd5ee1dffe95442b81e1d38069b0eefaf8d",
+      "image": "ghcr.io/viren070/aiostreams@sha256:47a5db02d8d748cbfefe14633140dc06ebd0ef81f2291abbde17b395c55c2a94",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -88,7 +88,7 @@
       "platform": "linux/amd64"
     },
     "aiomanager": {
-      "image": "ghcr.io/sonicx161/aiomanager@sha256:f23319cafee4c02c44f1299d5abbfba0f9512e8c1d3f7e6a5d4366673a644439",
+      "image": "ghcr.io/sonicx161/aiomanager@sha256:0b3787c0e87577c3d234198ec2ebb174be61afd023cc281d632ede8ebf932379",
       "platform": "linux/amd64"
     },
     "homepage": {
