@@ -13,7 +13,7 @@
       "platform": "linux/amd64"
     },
     "headscale": {
-      "image": "headscale/headscale@sha256:f549a444481d7ab0ad8b506a7ee43cadb00001a20fbaec34b56f8ccb136735e0",
+      "image": "headscale/headscale@sha256:283bc78297214ae91da36c90ac0ee71c81a98afc2d47e0f4bd1eecde049ae1c8",
       "platform": "linux/amd64"
     },
     "headplane": {
@@ -76,7 +76,7 @@
       "platform": "linux/amd64"
     },
     "easyproxy": {
-      "image": "ghcr.io/realbestia1/easyproxy@sha256:7a901a952c3f3d4467dd8045bb48e7bdc54c278deb3a5cdf3078839fbcf10a71",
+      "image": "ghcr.io/realbestia1/easyproxy@sha256:fbbcb2fc904e3d9bff66269bc954cf321b68c3486078ec8d123d3726c5d10036",
       "platform": "linux/amd64"
     },
     "streamvix": {
@@ -88,7 +88,7 @@
       "platform": "linux/amd64"
     },
     "aiomanager": {
-      "image": "ghcr.io/sonicx161/aiomanager@sha256:f445f70f8590262d01d58c654144609fec747473a3d23e63485fd63c831aac57",
+      "image": "ghcr.io/sonicx161/aiomanager@sha256:fd069740b58cb0c068e7dfb3b469d3919053a482f98cdfe6b33a0f9c9fe362f9",
       "platform": "linux/amd64"
     },
     "homepage": {
