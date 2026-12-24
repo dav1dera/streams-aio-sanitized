@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:6e1db9eed0e689e5b95c69b46a04d7913a03268ba518f29d2ff4f95fd71b0749",
+      "image": "ghcr.io/viren070/aiostreams@sha256:c09c39849a8296a596eddd4f98ded9c2593ac5a725af12551265c52740c45b2a",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -76,11 +76,11 @@
       "platform": "linux/amd64"
     },
     "easyproxy": {
-      "image": "ghcr.io/realbestia1/easyproxy@sha256:fbbcb2fc904e3d9bff66269bc954cf321b68c3486078ec8d123d3726c5d10036",
+      "image": "ghcr.io/realbestia1/easyproxy@sha256:d74f7f616102224b927f9da177f7c33a7cb5a6a8ffc66da3261ebf8e0b763b05",
       "platform": "linux/amd64"
     },
     "streamvix": {
-      "image": "qwertyuiop8899/streamvix@sha256:1a95d9561d2e060bc6a27658b46c7171c12d4075170f96fde47a5ef2f1bef828",
+      "image": "qwertyuiop8899/streamvix@sha256:337f287c70bcb688d9cfebc1700bc6050ff4416382ba7919f3039debe590b8d5",
       "platform": "linux/amd64"
     },
     "tvvoo": {
