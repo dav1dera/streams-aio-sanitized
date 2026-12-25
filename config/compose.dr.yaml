@@ -37,7 +37,7 @@
       "platform": "linux/amd64"
     },
     "aiostreams": {
-      "image": "ghcr.io/viren070/aiostreams@sha256:c09c39849a8296a596eddd4f98ded9c2593ac5a725af12551265c52740c45b2a",
+      "image": "ghcr.io/viren070/aiostreams@sha256:69bcdcf82c019b96162ee4ac2c442807a890287e369b61130b51cf2195727082",
       "platform": "linux/amd64"
     },
     "pgbouncer": {
@@ -76,7 +76,7 @@
       "platform": "linux/amd64"
     },
     "easyproxy": {
-      "image": "ghcr.io/realbestia1/easyproxy@sha256:d74f7f616102224b927f9da177f7c33a7cb5a6a8ffc66da3261ebf8e0b763b05",
+      "image": "ghcr.io/realbestia1/easyproxy@sha256:06596d166a3f9d83163fc5238eda43a03dc756c093e8d5bcab1d08245c2b82e7",
       "platform": "linux/amd64"
     },
     "streamvix": {
