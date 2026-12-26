@@ -45,7 +45,7 @@
     "configured_image": "ghcr.io/mhdzumair/mediaflow-proxy-light:latest"
   },
   "aiostreams": {
-    "image": "ghcr.io/viren070/aiostreams@sha256:69bcdcf82c019b96162ee4ac2c442807a890287e369b61130b51cf2195727082",
+    "image": "ghcr.io/viren070/aiostreams@sha256:d5389956135698f40ab223d0d251d892f69e7daf1ddcd169744d6184799835e7",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/viren070/aiostreams:nightly"
   },
@@ -90,7 +90,7 @@
     "configured_image": "quay.io/oauth2-proxy/oauth2-proxy:latest"
   },
   "easyproxy": {
-    "image": "ghcr.io/realbestia1/easyproxy@sha256:06596d166a3f9d83163fc5238eda43a03dc756c093e8d5bcab1d08245c2b82e7",
+    "image": "ghcr.io/realbestia1/easyproxy@sha256:ee945ee6a7c0c07820bec67f1c2af4cad1510f1ec51cb7443847bfbd665c5048",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/realbestia1/easyproxy:latest"
   },
@@ -105,7 +105,7 @@
     "configured_image": "qwertyuiop8899/tvvoo:latest"
   },
   "aiomanager": {
-    "image": "ghcr.io/sonicx161/aiomanager@sha256:fd069740b58cb0c068e7dfb3b469d3919053a482f98cdfe6b33a0f9c9fe362f9",
+    "image": "ghcr.io/sonicx161/aiomanager@sha256:6560d6ec3e0263b0972cb247ba461913711ccf8e260436bfd7d931855a432301",
     "platform": "linux/amd64",
     "configured_image": "ghcr.io/sonicx161/aiomanager:beta"
   },
@@ -150,7 +150,7 @@
     "configured_image": "muniftanjim/stremthru:latest"
   },
   "jackett": {
-    "image": "lscr.io/linuxserver/jackett@sha256:2441fec302e107aec77453aec2420ff19cc3a3d77c00a4a93171c738ee82cb32",
+    "image": "lscr.io/linuxserver/jackett@sha256:5d4f4e32a8828727d26d6401ddfa8792e815ee3e6a221fb30021a5a6cbc35035",
     "platform": "linux/amd64",
     "configured_image": "lscr.io/linuxserver/jackett:latest"
   },
