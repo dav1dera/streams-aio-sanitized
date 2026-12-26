@@ -18,3 +18,4 @@ max_db_connections = 0
 client_idle_timeout = 360
 server_idle_timeout = 120
 query_wait_timeout = 60
+track_extra_parameters = idle_in_transaction_session_timeout
