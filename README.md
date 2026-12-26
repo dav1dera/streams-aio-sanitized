@@ -16,7 +16,7 @@ L'obiettivo è un **disaster recovery**: i database applicativi ricostruibili po
 
 Apri [Recovery compatibility](https://github.com/dav1dera/streams-aio-sanitized/actions/workflows/recovery-compatibility.yml) e verifica il commit associato al backup. GitHub ripete il controllo a ogni push su `main`, nelle pull request e tutti i giorni alle 06:17 UTC. Puoi anche scegliere **Run workflow**.
 
-- **Piano di recupero e NPM** usa il codice verificato della Recovery GUI dev.13. Controlla i servizi, le reti e l’ordine di avvio. Legge la versione di Nginx Proxy Manager dall’immagine esatta, senza avviare il container. Prova gli script per certificati e proxy con dati simulati.
+- **Piano di recupero e NPM** usa il codice verificato della Recovery GUI dev.13. Controlla servizi, reti, ordine di avvio, file env pubblici, riferimenti ai file privati, template e impronte delle configurazioni gestite. Legge la versione di Nginx Proxy Manager dall’immagine esatta, senza avviare il container. Prova gli script per certificati e proxy con dati simulati.
 - **Immagini** verifica che i registri forniscano le immagini per Linux amd64, che PostgreSQL corrisponda al profilo di avvio e che le dipendenze richieste abbiano un controllo di salute.
 - **INCOMPATIBLE** richiede di verificare la versione o la configurazione indicata. **UNAVAILABLE** significa che il controllo non ha potuto concludersi. Controlla il registro e riprova il job.
 

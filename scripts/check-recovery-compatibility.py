@@ -7,6 +7,7 @@ request a certificate, connect to a VM or rely on a workstation's Docker tags.
 from pathlib import Path
 import argparse
 import importlib.util
+import hashlib
 import io
 import ipaddress
 import json
@@ -73,12 +74,59 @@ def image_version(image):
         docker('rm', '--volumes', cid)
 
 
+def public_path(root, filename):
+    require(isinstance(filename, str) and filename and '\\' not in filename,
+            'UNSAFE_CONFIGURATION_PATH')
+    path = Path(filename)
+    require(not path.is_absolute() and '..' not in path.parts and path.parts,
+            'UNSAFE_CONFIGURATION_PATH')
+    target = root / path
+    require(target.resolve().is_relative_to(root.resolve()) and not target.is_symlink(),
+            'UNSAFE_CONFIGURATION_PATH')
+    return target
+
+
+def check_inputs(root, services):
+    plan = json.loads((root / 'config/dr-render-plan.json').read_bytes())
+    layout = json.loads((root / 'config/public-stack-layout.json').read_bytes())
+    resources = json.loads((root / 'config/service-resources.json').read_bytes())
+    private = set(plan['env_files']) | set(plan.get('service_folder_exports', {}))
+    private.update(layout['private_env_targets_from_restored_agent'])
+    generated = {row['destination'] for row in plan['files']}
+    templates = {row['template'] for row in plan['files'] if 'template' in row}
+    for path in templates:
+        require(public_path(root, path).is_file(), 'TEMPLATE_MISSING ' + path)
+    for row in resources['configuration_files']:
+        path = public_path(root, row['path'])
+        require(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == row['sha256'],
+                'SERVICE_CONFIGURATION_HASH_MISMATCH ' + row['path'])
+    seen = set()
+    for name, service in services.items():
+        env = service.get('env_file', [])
+        for item in env if isinstance(env, list) else [env]:
+            if isinstance(item, dict) and item.get('required') is False:
+                continue
+            filename = item['path'] if isinstance(item, dict) else item
+            require(isinstance(filename, str), 'ENV_FILE_INVALID ' + name)
+            relative = Path(filename).as_posix()
+            if relative.startswith('.secrets/'):
+                # Check the public reference only. Never open a private file.
+                require('..' not in Path(filename).parts and relative in private,
+                        'PRIVATE_ENV_MAPPING_MISSING ' + name)
+            elif relative not in generated:
+                require(public_path(root, relative).is_file(), 'PUBLIC_ENV_MISSING ' + name)
+            seen.add(relative)
+    print(f'RECOVERY_INPUTS PASS env={len(seen)} templates={len(templates)} '
+          f'configs={len(resources["configuration_files"])}', flush=True)
+
+
 def check_model(root, gui):
     runtime = module(gui, 'runtime_profile')
     model = yaml.safe_load((root / 'docker-compose.yml').read_bytes())
     overlays = json.loads((root / 'config/compose.dr.yaml').read_bytes())['services']
     manifest = json.loads((root / 'config/dr-manifest.yaml').read_bytes())
     services = model['services']
+    check_inputs(root, services)
     require(set(services) == set(overlays), 'RECOVERY_SERVICE_SET_MISMATCH')
     for name, service in services.items():
         service.update(overlays[name])
@@ -114,12 +162,12 @@ def verify(gui, version):
     _, scripts = runtime.checked_sources(ROOT)
     source = scripts['scripts/npm-dr-helper.mjs']
     node = ['node', '--experimental-vm-modules']
-    subprocess.run([*node, str(ROOT / 'tests/check_npm_helper.mjs'), version], check=True, timeout=45)
     for scoped in (False, True):
         adapted = runtime.diagnostic_helper(runtime.scoped_helper(source) if scoped else source)
         data = json.dumps(dict(helper=adapted, scope=scoped, version=version)).encode()
         subprocess.run([*node, str(gui / 'tests/check_npm_versions.mjs')],
                        input=data, timeout=45, check=True)
+    subprocess.run([*node, str(ROOT / 'tests/check_npm_helper.mjs'), version], check=True, timeout=45)
     for test in ('check_domain_probe.mjs', 'check_route_probe.mjs'):
         subprocess.run([*node, str(gui / 'tests' / test), version], timeout=45, check=True)
     print(f'RECOVERY_NPM PASS version={version}', flush=True)

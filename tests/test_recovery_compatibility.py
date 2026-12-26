@@ -65,6 +65,15 @@ class Compatibility(unittest.TestCase):
         self.assertIn(b'NPM_HTTPS_VERIFIER PASS', result.stdout)
         self.assertNotIn(b'NPM_VERSION_GUARDS PASS', result.stdout)
 
+    def test_required_env_files_and_private_targets(self):
+        for path, error in (('data/test/missing.env', 'PUBLIC_ENV_MISSING'),
+                            ('.secrets/unmapped-fixture.env', 'PRIVATE_ENV_MAPPING_MISSING'),
+                            ('../file.env', 'UNSAFE_CONFIGURATION_PATH')):
+            with self.subTest(path=path), self.assertRaisesRegex(ValueError, error):
+                compat.check_inputs(ROOT, {'test': {'env_file': [path]}})
+        compat.check_inputs(ROOT, {'test': {'env_file': [
+            './.secrets/comet.env', {'path': 'missing.env', 'required': False}]}})
+
     def test_real_dependency_graph_and_pinned_gui(self):
         gui = ROOT / '.recovery-gui'
         if not gui.is_dir():
