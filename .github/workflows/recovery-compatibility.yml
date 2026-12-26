@@ -1,0 +1,80 @@
+name: Recovery compatibility
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  recovery:
+    name: Verify the restore plan and NPM against Recovery dev.13
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: dav1dera/streams-aio-recovery-gui
+          # Reviewed dev.13 commit. Always test a known GUI, never floating main.
+          ref: a3839f511ac7a8b5576c0212669985c791e0f5b3
+          path: .recovery-gui
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install PyYAML==6.0.3
+      - name: Test the checker with incompatible and unavailable inputs
+        run: python -B -m unittest discover -s tests -p 'test_recovery_compatibility.py' -v
+      - name: Check the real NPM package, helper pins and all restore waves
+        run: python -B scripts/check-recovery-compatibility.py --gui .recovery-gui
+      - name: Report scope
+        if: always()
+        run: |
+          echo "### Piano di recupero e NPM — $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          echo "GUI dev.13, immagini del commit e dati simulati. Nessun accesso alle VM, ai backup privati o a Cloudflare. Per un recupero completo verifica anche i servizi e i profili utente." >> "$GITHUB_STEP_SUMMARY"
+  images:
+    name: Verify pinned Linux images and dependencies
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install inspection tools
+        run: |
+          python -m pip install PyYAML==6.0.3
+          if ! command -v skopeo >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends skopeo
+          fi
+      - run: python -B -m unittest discover -s tests -p 'test_runtime_images.py' -v
+      - name: Inspect immutable linux/amd64 image configs
+        shell: bash
+        run: |
+          result=0
+          python -B scripts/check-runtime-images.py | tee "$RUNNER_TEMP/images.log" || result=$?
+          {
+            echo "### Immagini di recupero — $GITHUB_SHA"
+            echo '~~~'
+            grep -E '^(INCOMPATIBLE|UNAVAILABLE|services=)' "$RUNNER_TEMP/images.log" || true
+            echo '~~~'
+            case "$result" in
+              0) echo 'Metadati verificati.' ;;
+              2) echo 'Verifica incompleta. Riprova il job dopo aver controllato il registro indicato.' ;;
+              *) echo 'Verifica fallita. Controlla immagine, piattaforma e requisiti prima di usare il punto di recupero.' ;;
+            esac
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$result"

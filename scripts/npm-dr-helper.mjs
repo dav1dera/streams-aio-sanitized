@@ -42,7 +42,7 @@ try {
   let raw='';for await (const chunk of process.stdin)raw+=chunk;
   const input=JSON.parse(raw);const plan=input.plan;const oldId=plan.certificate.id;
   requireCondition(['reissue','verify'].includes(input.action),'INVALID_ACTION');
-  requireCondition(JSON.parse(fs.readFileSync('/app/package.json')).version==='2.16.0','NPM_VERSION_MISMATCH');
+  requireCondition(['2.16.0','2.17.1'].includes(JSON.parse(fs.readFileSync('/app/package.json')).version),'NPM_VERSION_MISMATCH');
   requireCondition(fs.existsSync('/data/database.sqlite') && fs.existsSync('/data/keys.json'),'INITIALIZED_REPLACEMENT_NPM_REQUIRED');
   const {default: certificates}=await import('/app/models/certificate.js');
   const {default: users}=await import('/app/models/user.js');

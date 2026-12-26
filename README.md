@@ -12,6 +12,16 @@ L'obiettivo è un **disaster recovery**: i database applicativi ricostruibili po
 
 **[Come funziona](#come-funziona)** · **[Cosa viene pubblicato](#cosa-viene-pubblicato)** · **[Esempio Comet](#esempio-pratico-aggiungere-comet)** · **[Installazione](#attivare-la-sincronizzazione)** · **[Ripristino](#ripristinare-su-un-nuovo-host)** · **[Guida pratica](docs/ESEMPI-PRATICI.md)**
 
+## Posso recuperare lo stack dopo un aggiornamento?
+
+Apri [Recovery compatibility](https://github.com/dav1dera/streams-aio-sanitized/actions/workflows/recovery-compatibility.yml) e verifica il commit associato al backup. GitHub ripete il controllo a ogni push su `main`, nelle pull request e tutti i giorni alle 06:17 UTC. Puoi anche scegliere **Run workflow**.
+
+- **Piano di recupero e NPM** usa il codice verificato della Recovery GUI dev.13. Controlla servizi, reti, ordine di avvio, file env pubblici, riferimenti ai file privati, template e impronte delle configurazioni gestite. Legge la versione di Nginx Proxy Manager dall’immagine esatta, senza avviare il container. Prova gli script per certificati e proxy con dati simulati.
+- **Immagini** verifica che i registri forniscano le immagini per Linux amd64, che PostgreSQL corrisponda al profilo di avvio e che le dipendenze richieste abbiano un controllo di salute.
+- **INCOMPATIBLE** richiede di verificare la versione o la configurazione indicata. **UNAVAILABLE** significa che il controllo non ha potuto concludersi. Controlla il registro e riprova il job.
+
+Per NPM 2.17.1 usa la [GUI dev.13](https://github.com/dav1dera/streams-aio-recovery-gui/releases/tag/v0.5.0-dev.13) anche per i backup precedenti. Un controllo verde copre i file pubblici e la compatibilità con quella GUI. Il collaudo degli accessi privati e delle richieste reali di Stremio richiede le VM. La verifica GitHub è in sola lettura e lascia invariati i backup e la loro rotazione.
+
 ## Come funziona
 
 ![Flussi separati per configurazione pubblica, secret e backup cifrati](docs/images/local-to-github.svg)
