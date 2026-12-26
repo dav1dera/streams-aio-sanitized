@@ -65,7 +65,7 @@
     "configured_image": "redis:latest"
   },
   "wud": {
-    "image": "getwud/wud@sha256:8712a77abef7b5df8098b9f13d97da2fe2c162b9140369e7d5f1f53bafeb8539",
+    "image": "getwud/wud@sha256:f2f3d2e14b6e9b69ba372a64c99076d5a927ba8e6bc2f4d4cbcc936ed3200f48",
     "platform": "linux/amd64",
     "configured_image": "getwud/wud:latest"
   },
@@ -130,7 +130,7 @@
     "configured_image": "qmcgaw/deunhealth:latest"
   },
   "gluetun": {
-    "image": "qmcgaw/gluetun@sha256:44a82caf5b866193bfdfe8ffffbb11b20ce8138a917466c2c9bff9a52861c1a5",
+    "image": "qmcgaw/gluetun@sha256:2af8d09b46f8b60437b67312a8509ab74d6a1afd71a460c896c19dc03208882d",
     "platform": "linux/amd64",
     "configured_image": "qmcgaw/gluetun:latest"
   },
@@ -150,17 +150,17 @@
     "configured_image": "muniftanjim/stremthru:latest"
   },
   "jackett": {
-    "image": "lscr.io/linuxserver/jackett@sha256:5d4f4e32a8828727d26d6401ddfa8792e815ee3e6a221fb30021a5a6cbc35035",
+    "image": "lscr.io/linuxserver/jackett@sha256:6b538b14310bd056fca46ac8aac9594edc896c739c3ebdad813e3d0710dfbf4a",
     "platform": "linux/amd64",
     "configured_image": "lscr.io/linuxserver/jackett:latest"
   },
   "seanime": {
-    "image": "umagistr/seanime@sha256:efd6298e21aa63639b1f85500c9ebf995ecea989bbbaef3b11210f0e5e45eef5",
+    "image": "umagistr/seanime@sha256:b2bbf54e19c339451d189cf119f7e020a8b43f6e4f1a15587100fb4418b0e9ad",
     "platform": "linux/amd64",
     "configured_image": "umagistr/seanime:latest"
   },
   "seanime-shared": {
-    "image": "umagistr/seanime@sha256:efd6298e21aa63639b1f85500c9ebf995ecea989bbbaef3b11210f0e5e45eef5",
+    "image": "umagistr/seanime@sha256:b2bbf54e19c339451d189cf119f7e020a8b43f6e4f1a15587100fb4418b0e9ad",
     "platform": "linux/amd64",
     "configured_image": "umagistr/seanime:latest"
   }
